@@ -1,0 +1,175 @@
+@import "/assets/css/general-ebooks.css";
+
+body {
+}
+p {
+    opacity: 0.6;
+}
+main {
+}
+main .hero {
+    padding-top: 147px;
+    padding-bottom:100px;
+    min-height:640px;
+    position: relative;
+
+    background-color: #0B0307;
+    background-image: url("../images/bg-main.png");
+    background-position: right bottom;
+    background-size: auto 100%;
+    background-repeat: no-repeat;
+}
+main .hero .bottom-overlay {
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 100%;
+    height: 130px;
+    z-index:1;
+
+    background: linear-gradient(180deg, rgba(11, 3, 7, 0.00) 0%, #0B0307 100%);
+    filter: blur(0px);
+}
+main .hero .section-header {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    align-self: stretch;
+    justify-self: center;
+    max-width: 816px;
+    z-index: 2;
+}
+main .hero .section-header img {
+    height:70px;
+}
+main .hero .section-header h1 {
+    font-size: 56px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 120%; /* 67.2px */
+    text-align:center;
+}
+main .hero .section-header h2 {
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 120%; /* 38.4px */
+    text-align:center;
+}
+main .hero .section-header p {
+    text-align: center;
+}
+
+/* Extra small devices (portrait phones, less than 576px) */
+@media (max-width: 575.98px) {
+    main .hero {
+        background-position: calc(100% + 200px) bottom;
+    }
+    main .hero .section-header img {
+        height: 60px;
+    }
+    main .hero .section-header h1 {
+        font-size: 40px;
+    }
+    main .hero .section-header h2 {
+        font-size: 26px;
+    }
+}
+
+/*** OPTIN INLINE ***/
+.optin-inline {
+    position: relative;
+    max-width: 392px;
+    margin: 0 auto;
+    z-index: 2;
+    padding-top: 20px;
+}
+.optin-inline label {
+    color: #FDFCF6;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 120%;
+    margin-bottom: 8px;
+}
+.optin-inline .optin-form .form-row>.col, .form-row>[class*=col-] {
+    padding-right: 6px;
+    padding-left: 6px;
+}
+.optin-inline .optin-form .form-row + .form-row {
+    margin-top: 12px;
+}
+.optin-inline .optin-form .form-control {
+    color: #FDFCF6;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 150%; /* 22.4px */
+    height: 46px;
+    padding: 8px 16px;
+
+    border-radius: 4px;
+    border: 1px solid rgba(11, 3, 7, 0.10);
+    background: #373433;
+}
+.optin-inline ::placeholder {
+    color: rgba(253, 252, 246, 0.4);
+}
+.optin-inline ::-ms-input-placeholder {
+    color: rgba(253, 252, 246, 0.4);
+}
+.optin-inline .iti__selected-flag {
+    color: #FDFCF6;
+}
+.optin-inline .iti__country-list {
+    background-color: #373433;
+    border: none;
+}
+.optin-inline .btn-cta {
+    display: flex;
+    padding: 12px 16px;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    align-self: stretch;
+}
+.optin-inline .section-footer {
+}
+.optin-inline .section-footer .legal {
+    text-align: center;
+    font-size: 12px;
+    font-style: italic;
+    font-weight: 400;
+    line-height: 150%;
+    opacity: 0.6;
+    padding-bottom: 16px;
+}
+.optin-inline .section-footer .no-thanks {
+    text-align: center;
+    padding-top: 24px;
+}
+.optin-inline .section-footer .no-thanks a {
+    color: #FDFCF6;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 150%; /* 24px */
+    text-decoration: underline;
+}
+.optin-inline .section-footer .no-thanks a:hover {
+    color: #FDFCF6;
+    text-decoration: none;
+}
+
+/* Small devices (landscape phones, less than 768px) */
+@media (max-width: 767.98px) {
+    .optin-inline .optin-form .form-row > .col-12 + .col-12 {
+        margin-top: 12px;
+    }
+    .optin-inline .optin-form input[type=email],.optin-inline .optin-form input[type=tel] {
+        width: 100%;
+        margin-bottom: 12px !important;
+    }
+}

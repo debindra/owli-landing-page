@@ -1,0 +1,7 @@
+{
+    "name": "app/php-application",
+    "description": "Vanilla PHP Application",
+    "require": {
+        "php": "^8.2"
+    }
+}

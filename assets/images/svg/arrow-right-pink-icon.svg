@@ -1,0 +1,23 @@
+<svg width="55" height="55" viewBox="0 0 55 55" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="55" height="55" fill="#EFEFEF"/>
+<g id="Proto Components">
+<path d="M-87 -386C-87 -387.105 -86.1046 -388 -85 -388H5714C5715.1 -388 5716 -387.105 5716 -386V2504C5716 2505.1 5715.1 2506 5714 2506H-85.0001C-86.1047 2506 -87 2505.1 -87 2504V-386Z" fill="white" fill-opacity="0.2"/>
+<path d="M-85 -387H5714V-389H-85V-387ZM5715 -386V2504H5717V-386H5715ZM5714 2505H-85.0001V2507H5714V2505ZM-86 2504V-386H-88V2504H-86ZM-85.0001 2505C-85.5523 2505 -86 2504.55 -86 2504H-88C-88 2505.66 -86.657 2507 -85.0001 2507V2505ZM5715 2504C5715 2504.55 5714.55 2505 5714 2505V2507C5715.66 2507 5717 2505.66 5717 2504H5715ZM5714 -387C5714.55 -387 5715 -386.552 5715 -386H5717C5717 -387.657 5715.66 -389 5714 -389V-387ZM-85 -389C-86.6568 -389 -88 -387.657 -88 -386H-86C-86 -386.552 -85.5523 -387 -85 -387V-389Z" fill="black" fill-opacity="0.1"/>
+<rect id="Rectangle 40" x="-74" y="-141" width="572" height="1754" fill="#0B0307"/>
+<g id="btn-c">
+<rect x="-19.5" y="-94.5" width="94" height="244" rx="4.5" stroke="#9747FF" stroke-dasharray="10 5"/>
+<g id="Property 1=Variant2">
+<g clip-path="url(#clip0_4252_1894)">
+<rect width="55" height="55" rx="27.5" fill="#FDFCF6" fill-opacity="0.15"/>
+<path id="Vector 1 (Stroke)" fill-rule="evenodd" clip-rule="evenodd" d="M32.2781 18.4756L41.3026 27.5L32.2781 36.5245L30.3268 34.5731L36.0202 28.8798H14.745V26.1202H36.0202L30.3268 20.4269L32.2781 18.4756Z" fill="#ED5597"/>
+</g>
+<rect x="0.335366" y="0.335366" width="54.3293" height="54.3293" rx="27.1646" stroke="#FDFCF6" stroke-opacity="0.15" stroke-width="0.670732"/>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_4252_1894">
+<rect width="55" height="55" rx="27.5" fill="white"/>
+</clipPath>
+</defs>
+</svg>
